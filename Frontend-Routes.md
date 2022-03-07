@@ -16,6 +16,8 @@
 
 ### /search
 
+### /search/:searchword
+
 
 ## **User Auth**
 
