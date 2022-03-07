@@ -39,12 +39,12 @@
 > ## As a logged in user: 
 >> * I want to log out by clicking `Log out` or `Sign out` in the user icon dropdown menu within the navigation bar. 
 >>> ### While on any page of the site:
->>>> * I expect to find a log out option in the user icon within the navigation bar.
+>>>> * I expect to find a log out option in the user icon dropdown menu within the navigation bar.
 >>>> * I expect to be redirected to the `/welcome` or `/login` page.
 
-## Questions
+## Images
 
-### Create Questions
+### Upload image
 
 * As a logged in user, I want to be able to post new questions.
   * When I click the add question button in the nav bar:
