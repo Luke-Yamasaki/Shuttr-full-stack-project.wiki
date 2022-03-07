@@ -25,12 +25,22 @@
 > * The preview card also has an optional `Add a description` input. 
 > * When the user is ready, they can click the blue Upload Photo button under the navbar in the right corner of the screen.
 > * A modal with a confirmation message will appear. Select Upload or Continue Editing.
-> * Get redirected to the `users/:userId` profile page.
+> * Get redirected to the `/users/:userId` profile page.
 
 ### Read
-> * 
+> * Find images based on userId, imageId, and tags.
+> * Images will appear in card components that have uploader profile pictures and info. 
+> * If you uploaded the image, the user name in the image card will say `by YOU!`.
+> * Individual photos have a footer with uploader info, comments count and the date the image was photographed or exported from software. 
+> * If the user scrolls down, you will see comments, tags and additional info about privacy, usage rights and safety. 
+
 ### Update
+> * If you uploaded the image, you will see an edit icon in the bottom right of the image preview field.
+> * Clicking the edit icon opens a `<ul>` list with the options: `Editor`, `Rotate`, `Replace`, and `Delete`. 
+> * Crop and scale the image in Editor.
+
 ### Delete
+> * 
 
 # Comments
 ### Create
