@@ -63,12 +63,15 @@
 # Tags
 ### Create
 > * Add a tag when you upload an image.
+> * A new tag will be created if it is not in the database. Tags do not have a userId reference, but will have a created at key value pair. (This will be implemented to prevent users from registering hundreds or thousands of tags and finding ways to sell tag ownership to other members.)
 > * You can also add tags in the right sidebar for the `/images/:imageId` page.
 
 ### Read
 > * Click on tags in individual image pages or select a tag from the explore page's `Trending` section.
-> * Tags will be organized into `Trending Tags - Now`, `Trending Tags - This week` and `Tags - All Time Most Popular` sections.
+> * Tags will be organized into `Trending Tags - Now`, `Trending Tags - This Week` and `Tags - All Time Most Popular` sections.
+
 ### Delete
+> * Tags will automatically 
 
 # Search
 
