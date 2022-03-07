@@ -10,3 +10,15 @@
 | hashedPassword  | varchar   | not null              |
 | created_at      | timestamp | not null              |
 | updated_at      | timestamp | not null              |
+
+# Images
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| userId      | varchar   | not null              |
+| title       | varchar   | not null              |
+| description | text      |                       |
+| imageUrl    | varchar   | not null              |
+| created_at  | timestamp | not null              |
+| updated_at  | timestamp | not null              |
