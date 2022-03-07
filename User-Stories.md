@@ -8,7 +8,7 @@
 
 ## Demo 
 > ### As a demo user:
->> * I want to skip authentication at the click on a button.
+>> * I want to skip authentication at the click of a button.
 >> * I want to do everything a normal user can do.
 >> * However, I do not expect to be able to change demo-user account settings.
 
