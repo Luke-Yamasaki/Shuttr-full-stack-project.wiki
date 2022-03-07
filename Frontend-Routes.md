@@ -1,6 +1,7 @@
 # **Visiting**
 
 ### /welcome
+> * If there is no session user, you will be redirected here when trying to access `shuttr-aa.herokuapp.com/`.
 
 ### /users
 
