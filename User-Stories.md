@@ -108,3 +108,18 @@
 >> ### When I'm on the `/images`, `/images/:imageId`, `/images/:imageId/comments` or `/images/:imageId/comments/:commentId` pages:
 >>> * I can hover over my comment and a delete icon will appear.
 >>> * I can click `Delete` to permanently delete a comment I posted.
+
+# Tags
+
+## Search for tag
+> ## As a logged in _or_ logged out user, I want to find images that have a certain tag.
+>> ### When I'm on the `/images` page:
+>>> * I expect to find a `Trending` button that will redirect to `/images/tags` and show tags organized into categories.
+>>> * If I click on a tag, I expect to be redirected to `/images/tags/:tagName`.
+>> ### When I'm on the `/images/:imageId` page:
+>>> * I expect to see a list of tags that the photo has.
+>>> * If I click on a tag, I expect to be redirected to `/images/tags/:tagName`.
+>> ### When I'm on the `/search` page:
+>>> * I expect to be able to search for tag names.
+>>> * I expect to be able to filter by image or tag.
+>>> * I expect to see a gallery of images that contain the searched tag name. 
