@@ -1,36 +1,36 @@
 ## Visiting
 
-# /welcome
+### /welcome
 
-# /users
+### /users
 
-# /users/:userId
+### /users/:userId
 
-# /images
+### /images
 
-# /images/:imageId
+### /images/:imageId
 
-# /images/tags
+### /images/tags
 
-# /images/tags/:tagName
+### /images/tags/:tagName
 
-# /search
+### /search
 
 
 ## User Auth
 
-# /login
+### /login
 
-# /signup
+### /signup
 
 
 ## Session User
 
-# Everything from Visiting User &&
+### Everything from Visiting User &&
 
-# /
+### /
 
-# /upload
+### /upload
 
 # /account
 
