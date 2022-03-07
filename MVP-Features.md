@@ -1,8 +1,8 @@
 # User actions
-
-* Visiting users (not a demo user) will be redirected to the welcome page.
-* Visiting users can search for images, people and tags from the welcome page.
-* Visiting users cannot upload images or comment on images. 
+## Visiting user
+> * Visiting users (not a demo user) will be redirected to the welcome page.
+> * Visiting users can search for images, people and tags from the welcome page.
+> * Visiting users cannot upload images or comment on images. 
 
 * Users can sign up, log in, edit their info and log out.
 * Logged in users are redirected to their feed.
