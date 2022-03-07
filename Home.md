@@ -7,12 +7,12 @@
 ### Features
 
 #### Visiting user (not a demo user):
-##### * Search for images, people or tags.
+> * Search for images, people or tags.
 
 #### Session user:
-##### * Discover all images, users and tags on the explore page.
-##### * Upload an image and add a title, description, and tag(s).
-##### * Edit or delete your images.
-##### * Comment on images.
-##### * Edit or delete your comments. 
-##### * Edit or delete user information.
+> * Discover all images, users and tags on the explore page.
+> * Upload an image and add a title, description, and tag(s).
+> * Edit or delete your images.
+> * Comment on images.
+> * Edit or delete your comments. 
+> * Edit or delete user information.
