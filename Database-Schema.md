@@ -33,3 +33,15 @@
 | content     | text      |                       |
 | created_at  | timestamp | not null              |
 | updated_at  | timestamp | not null              |
+
+# Tags
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| title       | varchar   | not null              |
+| created_at  | timestamp | not null              |
+
+
+
+
