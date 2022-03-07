@@ -22,3 +22,14 @@
 | imageUrl    | varchar   | not null              |
 | created_at  | timestamp | not null              |
 | updated_at  | timestamp | not null              |
+
+# Comments
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| userId      | varchar   | not null              |
+| imageId     | varchar   | not null              |
+| content     | text      |                       |
+| created_at  | timestamp | not null              |
+| updated_at  | timestamp | not null              |
