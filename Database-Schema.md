@@ -2,6 +2,8 @@
 ![Shuttr DB Diagram](https://drive.google.com/file/d/1zM4pUfQeZlX76MXurCgPpLGJC1XQ-SuQ/view?usp=sharing)
 
 # Users
+There will be no usernames. Users will login with their email, and their first and last names will be incorporated into React components.
+(This will be implemented to prevent users from registering hundreds or thousands of usernames and finding ways to sell them to other members.)
 
 | column name     | data type | details               |
 |-----------------|-----------|-----------------------|
@@ -38,7 +40,7 @@
 | updated_at  | timestamp | not null              |
 
 # Tags
-Tags do not have a userId reference, but will have a created at key value pair. (This will be implemented to prevent users from registering hundreds or thousands of tags and finding ways to sell tag ownership to other members.)
+Tags do not have a userId reference, but will have a created_at key-value pair. (This will be implemented to prevent users from registering hundreds or thousands of tags and finding ways to sell tag ownership to other members.)
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
