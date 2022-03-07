@@ -89,15 +89,12 @@
 >>>> * I expect to be able to scroll down and see a comments thread with an `Add a comment` bubble at the end of the thread.
 >>>> * I expect to enter in a comment, click `Add comment` and see my comment appear at the end of the thread.
 
-## View image
-> ## As a logged in _or_ logged out user, I want to explore and search for images.
->> ### When I'm on the `/images` page:
->>> * I expect to view the most recently posted images.
->>> * I expect to also filter through images by tags and users.
->> ### When I search for an image in the navbar:
->>> * I expect to see a list of images that match the criteria.
->> ### When I search for a specific image in the browser's navigation bar:
->>> * I expect to be redirected to the specific image's page at `/images/:imageId`.
+## View comment
+> ## As a logged in _or_ logged out user, I want to search for a specific comment in a thread.
+>> ### When I'm on the `/images/:imageId/comments` page:
+>>> * I expect to view the entire thread for a specific image.
+>> ### When I enter `shuttr-aa.herokuapp.com/images/:imageId/comments/:commentId`:
+>>> * I expect the browser window to move to the exact location of the specific comment and have the background of the comment component highlighted.
 
 ## Update image
 > ### As a logged in user, I want to edit my image by clicking an `Edit` button associated with the image anywhere that my image appears.
