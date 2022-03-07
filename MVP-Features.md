@@ -17,9 +17,21 @@
 > * Logged out Demo users will be redirected to the signup page.
 
 # Images
+### Create
+### Read
+### Update
+### Delete
 
 # Comments
+### Create
+### Read
+### Update
+### Delete
 
 # Tags
+### Create
+### Read
+### Delete
 
 # Search
+
