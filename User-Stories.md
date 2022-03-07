@@ -20,9 +20,9 @@
 >>>> * I do not like captchas.
 >>>> * I do not like to enter my birthday info, but I understand the need for safe search.
 >>>> * I expect to be redirected to a newsfeed or dashboard upon successful sign up.
->>> * When I enter invalid data on the sign-up form:
-    * I would like the website to display errors and not erase other valid inputs except for my password and confirmed password.
-    * I do not want to enter in information again if my first input was valid. 
+>>> ###  When I enter invalid data on the sign-up form:
+>>>> * I would like the website to display errors and not erase other valid inputs except for my password and confirmed password.
+>>>> * I do not want to enter in information again if my first input was valid. 
 
 ### Log in
 
