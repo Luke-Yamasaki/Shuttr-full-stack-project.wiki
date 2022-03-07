@@ -35,7 +35,7 @@
 >>>> * I would like the website to display errors and keep all input except for the password and confirmed password.
 >>>> * I want to see why my input failed and I do not want to enter in information again. 
 
-### Log Out
+## Log Out
 > ## As a logged in user: 
 >> * I want to log out by clicking `Log out` or `Sign out` in the user icon dropdown menu within the navigation bar. 
 >>> ### While on any page of the site:
