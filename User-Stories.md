@@ -96,15 +96,15 @@
 >> ### When I enter `shuttr-aa.herokuapp.com/images/:imageId/comments/:commentId`:
 >>> * I expect the browser window to move to the exact location of the specific comment and have the background of the comment component highlighted.
 
-## Update image
-> ### As a logged in user, I want to edit my image by clicking an `Edit` button associated with the image anywhere that my image appears.
-> ### As a logged in user, I want to edit my image info by entering info in a pop up form on in an input field within the image card.
->> ### When I'm on the `/images`, `/images/:imageId`, or `/users/:userId/uploads` pages:
->>> * I can click "Edit" to make permanent changes to images I have posted.
->>> * I can hover over my image title or description and an edit icon will appear.
->>> * I can edit image title and description info in a pop up window or in an input field within the image card.
+## Update comment
+> ## As a logged in user, I want to edit my comment by clicking an `Edit` button associated with the comment anywhere that my comment appears.
+>> ### When I'm on the `/images`, `/images/:imageId`, `/images/:imageId/comments` or `/images/:imageId/comments/:commentId` pages:
+>>> * I can hover over my comment and an edit icon will appear.
+>>> * I can click "Edit" to make permanent changes to the comment I posted.
+>>> * I can edit my comment in a pop up comment thread or in an input field within the comments thread at `/images/:imageId/comments`.
 
-## Delete image
-> ### As a logged in user, I want to be able to delete my images by clicking a `Delete` button associated with the image anywhere that my image appears.
->> ### When I'm on the `/images`, `/images/:imageId`, or `/users/:userId/uploads` pages:
->>> * I can click `Delete` to permanently delete an image I have posted.
+## Delete comment
+> ## As a logged in user, I want to delete my comment by clicking a `Delete` button associated with the comment anywhere that my comment appears.
+>> ### When I'm on the `/images`, `/images/:imageId`, `/images/:imageId/comments` or `/images/:imageId/comments/:commentId` pages:
+>>> * I can hover over my comment and a delete icon will appear.
+>>> * I can click `Delete` to permanently delete a comment I posted.
