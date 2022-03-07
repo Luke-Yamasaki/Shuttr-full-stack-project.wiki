@@ -21,18 +21,18 @@
 >>>> * I do not like to enter my birthday info, but I understand the need for safe search.
 >>>> * I expect to be redirected to a newsfeed or dashboard upon successful sign up.
 >>> ###  When I enter invalid data on the sign-up form:
->>>> * I would like the website to display errors and not erase other valid inputs except for my password and confirmed password.
->>>> * I do not want to enter in information again if my first input was valid. 
+>>>> * I would like the website to display errors and keep all input except for the password and confirmed password.
+>>>> * I want to see why my input failed and I do not want to enter in information again. 
 
 ### Log in
-
-* As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
-  * When I'm on the `/login` page:
-    * I would like to be able to enter my email and password on a clearly laid out form.
-    * After logging in, I want to be redirected to my newsfeed.
-  * When I enter invalid data on the log-in form:
-    * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
-      * So that I can try again without needing to refill forms I entered valid data into.
+> ### As a logged out user: 
+>> * I want to be able to log in to the website via a log-in form.
+>> ### When I'm on the `/login` page:
+>>> * I would like to enter my email and password on a clearly laid out form.
+>>> * After logging in, I want to be redirected to my newsfeed.
+>> ### When I enter invalid data on the log-in form:
+>>> * I would like the website to display errors and keep all input except for the password and confirmed password.
+>>> * I want to see why my input failed and I do not want to enter in information again. 
 
 ### Demo User
 
