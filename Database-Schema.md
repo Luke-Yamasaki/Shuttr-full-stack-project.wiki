@@ -1,5 +1,6 @@
 # Database diagram
-![Shuttr DB Diagram](https://drive.google.com/file/d/1zM4pUfQeZlX76MXurCgPpLGJC1XQ-SuQ/view?usp=sharing)
+![shuttr-db-schema-diagram](https://user-images.githubusercontent.com/89368363/157121203-82f4d6be-002a-40ce-9f67-5244fbb9a417.png)
+
 
 # Users
 There will be no usernames. Users will login with their email, and their first and last names will be incorporated into React components.
