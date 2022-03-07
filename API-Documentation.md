@@ -31,17 +31,8 @@ The comments route handles posting a comment, retrieving all comments, searching
 * DELETE  `/api/comments/:commentId`
 
 ## Tags
-The tags route handles creating a tag, retrieving all tags, searching for a tag, and deleting tags.
-* POST  `/api/images` The only way to create a tag is to upload a photo and type a tag name.
-* GET   `/api/images`
-* GET   `/api/images/:imageId`
-* PUT `/api/images/:imageId`
-* DELETE  `/api/images/:imageId`
-
-## ImageTag
-The images route handles uploading an image, retrieving all images, searching for images, editing images, and deleting images.
-* POST  `/api/images`
-* GET   `/api/images`
-* GET   `/api/images/:imageId`
-* PUT `/api/images/:imageId`
-* DELETE  `/api/images/:imageId`
+The tags route handles retrieving all tags, searching for a tag, and deleting tags.
+* POST  `/api/images` *The only way to create a new tag is to upload a photo and type a unique tag name.
+* GET   `/api/tags`
+* GET   `/api/tags/:tagId`
+* DELETE  `/api/tags/:tagId`
