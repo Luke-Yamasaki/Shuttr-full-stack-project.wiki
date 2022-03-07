@@ -63,7 +63,7 @@
 # Tags
 ### Create
 > * Add a tag when you upload an image.
-> * A new tag will be created if it is not in the database. Tags do not have a userId reference, but will have a created at key value pair. (This will be implemented to prevent users from registering hundreds or thousands of tags and finding ways to sell tag ownership to other members.)
+> * A new tag will be created if it is not in the database. 
 > * You can also add tags in the right sidebar for the `/images/:imageId` page.
 
 ### Read
