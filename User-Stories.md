@@ -68,15 +68,16 @@
       * So that I can read answers and comments
 
 ## Update image
-> ## As a logged in user, I want to edit my image by clicking an Edit button in the `/images/:imageId` page.
+> ## As a logged in user, I want to edit my image by clicking an `Edit` button associated with the image anywhere that my image appears.
 > ## As a logged in user, I want to edit my image info by entering info in a form at the bottom of the `/images/:imageId` page.
 >> ### When I'm on the `/images`, `/images/:imageId`, or `/users/:userId/uploads` pages:
 >>> * I can click "Edit" to make permanent changes to images I have posted.
-      * So that I can fix any errors I make in my questions.
+>>> * I can hover over my image title or description and an edit icon will appear.
+>>> * I can edit image title and description info in a pop up window or in an input field within the image card.
 
-### Deleting Questions
+### Deleting Images
 
-* As a logged in user, I want to be able to delete my questions by clicking a Delete button associated with the question anywhere that my question appears.
+* As a logged in user, I want to be able to delete my images by clicking a `Delete` button associated with the image anywhere that my image appears.
   * When I'm on the `/questions`, `/questions/:id`, or `/users/:id/questions` pages:
     * I can click "Delete" to permanently delete a question I have posted.
       * So that when I realize I shouldn't have publicly said something, I can easily remove it.
