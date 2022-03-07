@@ -19,9 +19,14 @@
 # Images
 ### Create
 > * Click on the cloud upload icon and get redirected to the image form page.
-> * You will see remaining photo count out of 100 and a drag and drop field with a file select option as well.
-> * Select a file and a grey block appears with a left sidebar that has input fields and a preview field that shows the selected image and its file name.
+> * The user will see remaining photo count out of 100 and a drag and drop field with a file select option as well.
+> * Select a file and a grey block appears with a left sidebar and a preview card.
+> * Edit the title, description, add tags, and change privacy settings.
 > * The preview card also has an optional `Add a description` input. 
+> * When the user is ready, they can click the blue Upload Photo button under the navbar in the right corner of the screen.
+> * A modal with a confirmation message will appear. Select Upload or Continue Editing.
+> * Get redirected to the `users/:userId` profile page.
+
 ### Read
 > * 
 ### Update
