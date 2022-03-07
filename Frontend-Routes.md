@@ -1,12 +1,6 @@
+## Visiting
+
 # /welcome
-
-# /login
-
-# /signup
-
-# /
-
-# /upload
 
 # /users
 
@@ -22,5 +16,23 @@
 
 # /search
 
+
+## User Auth
+
+# /login
+
+# /signup
+
+
+## Session User
+
+# Everything from Visiting User &&
+
+# /
+
+# /upload
+
 # /account
+
+
 
