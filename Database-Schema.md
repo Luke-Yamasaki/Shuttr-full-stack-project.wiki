@@ -1,3 +1,7 @@
+# Database diagram
+
+
+
 # Users
 
 | column name     | data type | details               |
