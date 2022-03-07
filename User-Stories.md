@@ -28,12 +28,12 @@
 ### Log in
 > ## As a logged out user: 
 >> * I want to be able to log in to the website via a log-in form.
->> ### When I'm on the `/login` page:
->>> * I would like to enter my email and password on a clearly laid out form.
->>> * After logging in, I want to be redirected to my newsfeed.
->> ### When I enter invalid data on the log-in form:
->>> * I would like the website to display errors and keep all input except for the password and confirmed password.
->>> * I want to see why my input failed and I do not want to enter in information again. 
+>>> ### When I'm on the `/login` page:
+>>>> * I would like to enter my email and password on a clearly laid out form.
+>>>> * After logging in, I want to be redirected to my newsfeed.
+>>> ### When I enter invalid data on the log-in form:
+>>>> * I would like the website to display errors and keep all input except for the password and confirmed password.
+>>>> * I want to see why my input failed and I do not want to enter in information again. 
 
 ### Log Out
 
