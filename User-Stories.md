@@ -16,11 +16,13 @@
 > ### As a new user:
 >> * I want to sign up for Shuttr via a sign-up form.
 >>> ### When I'm on the `/signup` page:
-    * I would like to be able to enter my email, username, and preferred password on a clearly laid out form.
-    * After signing up, I want to be redirected to a newsfeed.
-  * When I enter invalid data on the sign-up form:
-    * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
-    * So that I can try again without needing to refill forms I entered valid data into.
+>>>> * I would like to just enter my email, password and confirmed password on a clearly laid out form.
+>>>> * I do not like captchas.
+>>>> * I do not like to enter my birthdate, but I understand the need for safe search.
+>>>> * I expect to be redirected to a newsfeed or dashboard upon successful sign up.
+>>> * When I enter invalid data on the sign-up form:
+    * I would like the website to display errors and not erase other valid inputs except for my password and confirmed password.
+    * I do not want to enter in information again if my first input was valid. 
 
 ### Log in
 
