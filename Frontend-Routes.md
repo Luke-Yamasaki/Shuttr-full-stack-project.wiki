@@ -37,6 +37,8 @@
 
 ### /upload
 
+### /images/:imageId/edit
+
 ### /account
 
 
