@@ -53,13 +53,15 @@
 >>>> * I expect to be able to drag and drop or select an image(s) from from computer or phone. 
 >>>> * I expect to preview my image, crop or rotate it and edit the title, description and tag info. 
 
-### Viewing images
-
-* As a logged in _or_ logged out user, I want to be able to view a selection of the most recent questions.
-  * When I'm on the `/questions` page:
-    * I can view the ten most recently posted questions.
-      * So that I can see what my peers are asking. 
-
+## Viewing images
+> ## As a logged in _or_ logged out user, I want to explore and search for images.
+>> ### When I'm on the `/images` page:
+>>> * I expect to view the most recently posted images.
+>>> * I expect to also filter through images by tags and users.
+>> ### When I search for an image in the navbar:
+>>> * I expect to see a list of images that match the criteria.
+>> ### When I search for a specific image in the browser's navigation bar:
+>>> * I expect to be redirected to the specific image's page at `/images/:imageId`.
 * As a logged in _or_ logged out user, I want to be able to view a specific question and its associated answers and comments.
   * When I'm on the `/questions/:id` page:
     * I can view the content of the question, as well as the associated answers and comments.
