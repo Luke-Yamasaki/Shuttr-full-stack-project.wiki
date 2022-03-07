@@ -38,6 +38,7 @@
 | updated_at  | timestamp | not null              |
 
 # Tags
+Tags do not have a userId reference, but will have a created at key value pair. (This will be implemented to prevent users from registering hundreds or thousands of tags and finding ways to sell tag ownership to other members.)
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
