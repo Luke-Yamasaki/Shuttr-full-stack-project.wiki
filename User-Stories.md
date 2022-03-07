@@ -46,12 +46,12 @@
 
 ## Upload image
 > ## As a logged in user:
->> * I want to upload an image(s).
+>> * I want to upload a images.
 >>> ###  When I click the upload cloud icon in the nav bar:
 >>>> * I expect to be redirected to the `/upload` page.
 >>> * When I'm on the `/upload` page:
->>>> * I expect to be able to drag and drop or select an image(s) from from computer or phone. 
->>>> * I expect to preview my image, crop or rotate it and edit the title, description and tag info. 
+>>>> * I expect to be able to drag and drop or select an image(s) from my computer or phone. 
+>>>> * I expect to preview my image(s), crop or rotate them and edit the title, description and tag info. 
 
 ## Viewing images
 > ## As a logged in _or_ logged out user, I want to explore and search for images.
