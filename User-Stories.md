@@ -1,6 +1,6 @@
-## User Actions
+# User Actions
 
-### Visiting
+## Visiting
 > ### As a visiting, non-demo user:
 >> * I want to be able to explore Shuttr without having to create an account.
 
