@@ -42,6 +42,13 @@
 | title       | varchar   | not null              |
 | created_at  | timestamp | not null              |
 
+# ImageTag
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| imageId     | int       | not null              |
+| userId      | int       | not null              |
 
 
 
