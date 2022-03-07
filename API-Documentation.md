@@ -15,6 +15,12 @@ The users route handles signing up, retrieving all users, searching for users, e
 * DELETE  `/api/users/:userId`
 
 ## Images
+The images route handles uploading an image, retrieving all images, searching for images, editing images, and deleting images.
+* POST  `/api/images`
+* GET   `/api/images`
+* GET   `/api/images/:imageId`
+* PUT `/api/images/:imageId`
+* DELETE  `/api/images/:imageId`
 
 ## Comments
 
