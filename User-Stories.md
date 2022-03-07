@@ -1,19 +1,19 @@
 # User Actions
 
 ## Visiting
-> ### As a visiting, non-demo user:
+> ## As a visiting, non-demo user:
 >> * I want to be able to explore Shuttr without having to create an account.
 >> * I want to search for images, users or tags.
 >> * I want to see image info and comments.
 
 ## Demo 
-> ### As a demo user:
+> ## As a demo user:
 >> * I want to skip authentication at the click of a button.
 >> * I want to do everything a normal user can do.
 >> * However, I do not expect to be able to change demo-user account settings.
 
 ## Sign Up
-> ### As a new user:
+> ## As a new user:
 >> * I want to sign up for Shuttr via a sign-up form.
 >>> ### When I'm on the `/signup` page:
 >>>> * I would like to just enter my email, password and confirmed password on a clearly laid out form.
@@ -25,7 +25,7 @@
 >>>> * I want to see why my input failed and I do not want to enter in information again. 
 
 ### Log in
-> ### As a logged out user: 
+> ## As a logged out user: 
 >> * I want to be able to log in to the website via a log-in form.
 >> ### When I'm on the `/login` page:
 >>> * I would like to enter my email and password on a clearly laid out form.
