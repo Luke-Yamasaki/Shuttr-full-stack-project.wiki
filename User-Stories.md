@@ -3,11 +3,16 @@
 ## Visiting
 > ### As a visiting, non-demo user:
 >> * I want to be able to explore Shuttr without having to create an account.
+>> * I want to search for images, users or tags.
+>> * I want to see image info and comments.
 
+## Demo 
+> ### As a demo user:
+>> * I want to skip authentication at the click on a button.
+>> * I want to do everything a normal user can do.
+>> * However, I do not expect to be able to change demo-user account settings.
 
-
-
-### Sign Up
+## Sign Up
 
 * As a new user, I want to be able to sign up for the website via a sign-up form.
   * When I'm on the `/signup` page:
