@@ -42,20 +42,18 @@
 >>>> * I expect to find a log out option in the user icon dropdown menu within the navigation bar.
 >>>> * I expect to be redirected to the `/welcome` or `/login` page.
 
-## Images
+# Images
 
-### Upload image
+## Upload image
+> ## As a logged in user:
+>> * I want to upload an image(s).
+>>> ###  When I click the upload cloud icon in the nav bar:
+>>>> * I expect to be redirected to the `/upload` page.
+>>> * When I'm on the `/upload` page:
+>>>> * I expect to be able to drag and drop or select an image(s) from from computer or phone. 
+>>>> * I expect to preview my image, crop or rotate it and edit the title, description and tag info. 
 
-* As a logged in user, I want to be able to post new questions.
-  * When I click the add question button in the nav bar:
-    * I can write and submit a new question.
-      * So that I post questions to the CookNook community.
-    * When I'm on the `/questions` page:
-      * I can write and submit a new question at the top of the feed like Twitter.
-        * So that I post questions to the CookNook community.
-
-
-### Viewing Questions
+### Viewing images
 
 * As a logged in _or_ logged out user, I want to be able to view a selection of the most recent questions.
   * When I'm on the `/questions` page:
