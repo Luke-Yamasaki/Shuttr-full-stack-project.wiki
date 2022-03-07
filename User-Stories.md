@@ -71,7 +71,7 @@
 >>> * I can hover over my image title or description and an edit icon will appear.
 >>> * I can edit image title and description info in a pop up window or in an input field within the image card.
 
-### Deleting Images
+## Deleting Images
 > ### As a logged in user, I want to be able to delete my images by clicking a `Delete` button associated with the image anywhere that my image appears.
 >> ### When I'm on the `/images`, `/images/:imageId`, or `/users/:userId/uploads` pages:
 >>> * I can click `Delete` to permanently delete an image I have posted.
