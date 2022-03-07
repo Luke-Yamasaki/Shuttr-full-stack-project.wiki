@@ -20,7 +20,8 @@
 ### Create
 > * Click on the cloud upload icon and get redirected to the image form page.
 > * You will see remaining photo count out of 100 and a drag and drop field with a file select option as well.
-> * Select a file and a grey block appears with a left sidebar that has input fields and a preview field that shows the selected image and its file name. > * The preview card also has an optional `Add a description` input. 
+> * Select a file and a grey block appears with a left sidebar that has input fields and a preview field that shows the selected image and its file name.
+> * The preview card also has an optional `Add a description` input. 
 ### Read
 > * 
 ### Update
