@@ -36,10 +36,11 @@
 >>>> * I want to see why my input failed and I do not want to enter in information again. 
 
 ### Log Out
-
-* As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
-  * While on any page of the site:
-    * I can log out of my account and be redirected to a page displaying recent CookNook questions.
+> ## As a logged in user: 
+>> * I want to log out by clicking `Log out` or `Sign out` in the user icon dropdown menu within the navigation bar. 
+>>> ### While on any page of the site:
+>>>> * I expect to find a log out option in the user icon within the navigation bar.
+>>>> * I expect to be redirected to the `/welcome` or `/login` page.
 
 ## Questions
 
