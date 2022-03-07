@@ -1,4 +1,4 @@
-# Database diagram
+# Diagram
 ![shuttr-db-schema-diagram](https://user-images.githubusercontent.com/89368363/157121203-82f4d6be-002a-40ce-9f67-5244fbb9a417.png)
 
 
