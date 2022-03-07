@@ -25,7 +25,7 @@
 >>>> * I would like the website to display errors and keep all input except for the password and confirmed password.
 >>>> * I want to see why my input failed and I do not want to enter in information again. 
 
-### Log in
+## Log in
 > ## As a logged out user: 
 >> * I want to be able to log in to the website via a log-in form.
 >>> ### When I'm on the `/login` page:
