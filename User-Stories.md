@@ -62,25 +62,19 @@
 >>> * I expect to see a list of images that match the criteria.
 >> ### When I search for a specific image in the browser's navigation bar:
 >>> * I expect to be redirected to the specific image's page at `/images/:imageId`.
-* As a logged in _or_ logged out user, I want to be able to view a specific question and its associated answers and comments.
-  * When I'm on the `/questions/:id` page:
-    * I can view the content of the question, as well as the associated answers and comments.
-      * So that I can read answers and comments
 
 ## Update image
-> ## As a logged in user, I want to edit my image by clicking an `Edit` button associated with the image anywhere that my image appears.
-> ## As a logged in user, I want to edit my image info by entering info in a form at the bottom of the `/images/:imageId` page.
+> ### As a logged in user, I want to edit my image by clicking an `Edit` button associated with the image anywhere that my image appears.
+> ### As a logged in user, I want to edit my image info by entering info in a pop up form on in an input field within the image card.
 >> ### When I'm on the `/images`, `/images/:imageId`, or `/users/:userId/uploads` pages:
 >>> * I can click "Edit" to make permanent changes to images I have posted.
 >>> * I can hover over my image title or description and an edit icon will appear.
 >>> * I can edit image title and description info in a pop up window or in an input field within the image card.
 
 ### Deleting Images
-
-* As a logged in user, I want to be able to delete my images by clicking a `Delete` button associated with the image anywhere that my image appears.
-  * When I'm on the `/questions`, `/questions/:id`, or `/users/:id/questions` pages:
-    * I can click "Delete" to permanently delete a question I have posted.
-      * So that when I realize I shouldn't have publicly said something, I can easily remove it.
+> ### As a logged in user, I want to be able to delete my images by clicking a `Delete` button associated with the image anywhere that my image appears.
+>> ### When I'm on the `/images`, `/images/:imageId`, or `/users/:userId/uploads` pages:
+>>> * I can click `Delete` to permanently delete an image I have posted.
 
 ## Comments
 
