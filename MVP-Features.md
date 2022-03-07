@@ -62,7 +62,12 @@
 
 # Tags
 ### Create
+> * Add a tag when you upload an image.
+> * You can also add tags in the right sidebar for the `/images/:imageId` page.
+
 ### Read
+> * Click on tags in individual image pages or select a tag from the explore page's `Trending` section.
+> * Tags will be organized into `Trending Tags - Now`, `Trending Tags - This week` and `Tags - All Time Most Popular` sections.
 ### Delete
 
 # Search
