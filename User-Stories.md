@@ -18,7 +18,7 @@
 >>> ### When I'm on the `/signup` page:
 >>>> * I would like to just enter my email, password and confirmed password on a clearly laid out form.
 >>>> * I do not like captchas.
->>>> * I do not like to enter my birthdate, but I understand the need for safe search.
+>>>> * I do not like to enter my birthday info, but I understand the need for safe search.
 >>>> * I expect to be redirected to a newsfeed or dashboard upon successful sign up.
 >>> * When I enter invalid data on the sign-up form:
     * I would like the website to display errors and not erase other valid inputs except for my password and confirmed password.
