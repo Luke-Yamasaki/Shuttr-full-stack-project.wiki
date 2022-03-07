@@ -76,37 +76,38 @@
 >> ### When I'm on the `/images`, `/images/:imageId`, or `/users/:userId/uploads` pages:
 >>> * I can click `Delete` to permanently delete an image I have posted.
 
-## Comments
+# Comments
 
-### Answer Questions
+## Post comment
+> ## As a logged in user:
+>> * I want to comment on images.
+>>> ###  When I click the comment bubble icon in image card in a feed:
+>>>> * I expect to see a comment thread pop up.
+>>>> * I expect to see an `Add a comment` text input field within the comments thread pop up.
+>>>> * I expect to click on the input field and watch it expand.
+>>> * When I'm on the `/images/:imageId` page:
+>>>> * I expect to be able to scroll down and see a comments thread with an `Add a comment` bubble at the end of the thread.
+>>>> * I expect to enter in a comment, click `Add comment` and see my comment appear at the end of the thread.
 
-* As a logged in user, I want to be able to comment on answers.
-  * When I'm on the homepage, I want to click the title of the question in my feed so that I am redirected to the /questions/:id page
-    * When I'm on the `/questions` or `/questions/:id` page:
-      * I can write and submit a new answer.
+## View image
+> ## As a logged in _or_ logged out user, I want to explore and search for images.
+>> ### When I'm on the `/images` page:
+>>> * I expect to view the most recently posted images.
+>>> * I expect to also filter through images by tags and users.
+>> ### When I search for an image in the navbar:
+>>> * I expect to see a list of images that match the criteria.
+>> ### When I search for a specific image in the browser's navigation bar:
+>>> * I expect to be redirected to the specific image's page at `/images/:imageId`.
 
-### Viewing Answers
+## Update image
+> ### As a logged in user, I want to edit my image by clicking an `Edit` button associated with the image anywhere that my image appears.
+> ### As a logged in user, I want to edit my image info by entering info in a pop up form on in an input field within the image card.
+>> ### When I'm on the `/images`, `/images/:imageId`, or `/users/:userId/uploads` pages:
+>>> * I can click "Edit" to make permanent changes to images I have posted.
+>>> * I can hover over my image title or description and an edit icon will appear.
+>>> * I can edit image title and description info in a pop up window or in an input field within the image card.
 
-* As a logged in _or_ logged out user, I want to be able to view a selection of the most recent answers.
-  * When I'm on the `/questions` page:
-    * I can view the ten most recently posted questions.
-      * So that I can see what my peers are asking. 
-
-* As a logged in _or_ logged out user, I want to be able to view a specific question and its associated answers and comments.
-  * When I'm on the `/questions/:id` page:
-    * I can view the content of the question, as well as the associated answers and comments.
-      * So that I can read answers and comments
-
-### Updating Answers
-
-* As a logged in user, I want to be able to edit my answers by clicking an Edit button associated with the answer anywhere that my answer appears.
-  * When I'm on the `/questions`, `/questions/:id`, or `/users/:id/questions` pages:
-    * I can click "Edit" to make permanent changes to questions I have posted.
-      * So that I can fix any errors I make in my questions.
-
-### Deleting Answers
-
-* As a logged in user, I want to be able to delete my answers by clicking a Delete button associated with the answer anywhere that my answer appears.
-  * When I'm on the `/questions`, `/questions/:id`, or `/users/:id/questions` pages:
-    * I can click "Delete" to permanently delete an answer I have posted.
-      * So that when I realize I shouldn't have publicly said something, I can easily remove it.
+## Delete image
+> ### As a logged in user, I want to be able to delete my images by clicking a `Delete` button associated with the image anywhere that my image appears.
+>> ### When I'm on the `/images`, `/images/:imageId`, or `/users/:userId/uploads` pages:
+>>> * I can click `Delete` to permanently delete an image I have posted.
