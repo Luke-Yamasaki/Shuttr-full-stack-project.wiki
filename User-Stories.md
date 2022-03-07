@@ -13,9 +13,9 @@
 >> * However, I do not expect to be able to change demo-user account settings.
 
 ## Sign Up
-
-* As a new user, I want to be able to sign up for the website via a sign-up form.
-  * When I'm on the `/signup` page:
+> ### As a new user:
+>> * I want to sign up for Shuttr via a sign-up form.
+>>> ### When I'm on the `/signup` page:
     * I would like to be able to enter my email, username, and preferred password on a clearly laid out form.
     * After signing up, I want to be redirected to a newsfeed.
   * When I enter invalid data on the sign-up form:
