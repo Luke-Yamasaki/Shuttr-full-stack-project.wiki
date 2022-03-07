@@ -53,7 +53,7 @@
 >>>> * I expect to be able to drag and drop or select an image(s) from my computer or phone. 
 >>>> * I expect to preview my image(s), crop or rotate them and edit the title, description and tag info. 
 
-## Viewing images
+## View image
 > ## As a logged in _or_ logged out user, I want to explore and search for images.
 >> ### When I'm on the `/images` page:
 >>> * I expect to view the most recently posted images.
@@ -67,11 +67,11 @@
     * I can view the content of the question, as well as the associated answers and comments.
       * So that I can read answers and comments
 
-### Updating Questions
-
-* As a logged in user, I want to be able to edit my questions by clicking an Edit button associated with the question anywhere that my question appears.
-  * When I'm on the `/questions`, `/questions/:id`, or `/users/:id/questions` pages:
-    * I can click "Edit" to make permanent changes to questions I have posted.
+## Update image
+> ## As a logged in user, I want to edit my image by clicking an Edit button in the `/images/:imageId` page.
+> ## As a logged in user, I want to edit my image info by entering info in a form at the bottom of the `/images/:imageId` page.
+>> ### When I'm on the `/images`, `/images/:imageId`, or `/users/:userId/uploads` pages:
+>>> * I can click "Edit" to make permanent changes to images I have posted.
       * So that I can fix any errors I make in my questions.
 
 ### Deleting Questions
@@ -115,38 +115,3 @@
   * When I'm on the `/questions`, `/questions/:id`, or `/users/:id/questions` pages:
     * I can click "Delete" to permanently delete an answer I have posted.
       * So that when I realize I shouldn't have publicly said something, I can easily remove it.
-
-## Answers
-
-### Answer Questions
-
-* As a logged in user, I want to be able to answer questions.
-  * When I'm on the homepage, I want to click the title of the question in my feed so that I am redirected to the /questions/:id page
-    * When I'm on the `/questions` or `/questions/:id` page:
-      * I can write and submit a new answer.
-
-### Viewing Answers
-
-* As a logged in _or_ logged out user, I want to be able to view a selection of the most recent answers.
-  * When I'm on the `/questions` page:
-    * I can view the ten most recently posted questions.
-      * So that I can see what my peers are asking. 
-
-* As a logged in _or_ logged out user, I want to be able to view a specific question and its associated answers and comments.
-  * When I'm on the `/questions/:id` page:
-    * I can view the content of the question, as well as the associated answers and comments.
-      * So that I can read answers and comments
-
-### Updating Answers
-
-* As a logged in user, I want to be able to edit my answers by clicking an Edit button associated with the answer anywhere that my answer appears.
-  * When I'm on the `/questions`, `/questions/:id`, or `/users/:id/questions` pages:
-    * I can click "Edit" to make permanent changes to questions I have posted.
-      * So that I can fix any errors I make in my questions.
-
-### Deleting Answers
-
-* As a logged in user, I want to be able to delete my answers by clicking a Delete button associated with the answer anywhere that my answer appears.
-  * When I'm on the `/questions`, `/questions/:id`, or `/users/:id/questions` pages:
-    * I can click "Delete" to permanently delete an answer I have posted.
-      * So that when I realize I shouldn't have publicly said something, I can easily r
