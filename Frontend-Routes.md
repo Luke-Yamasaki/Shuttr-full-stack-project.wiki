@@ -17,14 +17,14 @@
 ### /search
 
 
-## User Auth
+## **User Auth**
 
 ### /login
 
 ### /signup
 
 
-## Session User
+## **Session User**
 
 ### Everything from Visiting User &&
 
