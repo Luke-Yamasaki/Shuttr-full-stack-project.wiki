@@ -40,13 +40,25 @@
 > * Crop and scale the image in Editor.
 
 ### Delete
-> * 
+> * If you uploaded the image, you can delete the image by navigating to the `/images/:imageId` page, clicking the edit icon and selecting the `Delete` red option.
 
 # Comments
 ### Create
+> * Navigate to `/images/:imageId` and scroll down to the comments section.
+> * If the thread is long, scroll down to the very bottom of the page to find the `Add a comment` bubble next to your user icon.
+> * In the explore or search results page, click on the comments icon to see a popup thread and `Add a comment` bubble.
+
 ### Read
+> * Once you post a comment, a comment card with your info and comment will appear. The card will also have edit, delete and link icons.
+> * If you click the link icon and navigate to the `/images/:imageId/comments/:commentId` page, the window will scroll to the location of your comment and highlight the background color of the comment card.
+
 ### Update
+> * Hover over your comment and click on the edit icon next to your comment.
+> * The same comment input field will appear and you can edit your comment.
+> * An updated at `<new Date()>` value will get stored in the database and appear in the comment component.
+
 ### Delete
+> * Click the trash icon in the comment component.
 
 # Tags
 ### Create
