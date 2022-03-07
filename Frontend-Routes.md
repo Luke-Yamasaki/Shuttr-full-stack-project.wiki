@@ -33,6 +33,7 @@
 ### Everything from Visiting User &&
 
 ### /
+> * If there is no session user, you will be redirected to `/welcome`.
 
 ### /upload
 
